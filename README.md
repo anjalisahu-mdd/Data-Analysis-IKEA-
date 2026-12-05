@@ -1,8 +1,9 @@
+
+---
 IKEA Gifting: Customer Analytics and RFM Segmentation
 An end to end data analytics project using SQL, Python, and Power BI
 
 ---
-
 Disclaimer
 IKEA Gifting is a fictional company name created for this educational portfolio project. It is not affiliated with, endorsed by, or representative of the real IKEA corporation in any way. All financial figures, customer counts, and business metrics shown in this project are derived entirely from a public, anonymized transactional dataset and do not reflect any real company's actual performance. The IKEA visual branding used in the dashboard is for design and storytelling purposes only.
 ---
@@ -55,7 +56,9 @@ Dashboard Structure
 Page 1 — Home: project title, navigation to the two report pages, and a glossary defining Recency, Frequency, Monetary, and Churned %.
 Page 2 — Business Overview: total customers, total revenue, churn %, and average customer value as headline KPIs, with a revenue/customer toggle, segment breakdowns, and month/quarter/year trend views. Filterable by month, quarter, year, country, segment, and churn status.
 Page 3 — RFM Analysis: a segment performance summary table showing customer count, revenue, and average R/F/M score per segment, average customer value by segment, and churn % trended over time.
+
 ---
+
 Sample SQL: Handling Mixed Date Formats
 ```sql
 SELECT
